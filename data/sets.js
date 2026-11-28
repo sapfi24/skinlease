@@ -292,7 +292,7 @@ const sets = [
     name: "Камуфляжный сет",
     tag: "Бесплатно",
     status: "tradeban",
-    statusUntil: "27.11",
+    statusUntil: "27.12",
     price: "500 ₽",
     duration: "6 дней",
     moneyback: "500 ₽",
