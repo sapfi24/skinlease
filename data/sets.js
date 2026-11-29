@@ -68,9 +68,9 @@ const sets = [
     tag: "С готовым инвентарём",
     status: "available",
     statusUntil: "22.11",
-    price: "5 150 ₽",
+    price: "3 850 ₽",
     duration: "6 дней",
-    moneyback: "3 150 ₽",
+    moneyback: "2 050 ₽",
 
     description:
       "★ Нож-бабочка | Чистая вода (MW) + ★ Мотоциклетные перчатки | Полигон (FT)",
