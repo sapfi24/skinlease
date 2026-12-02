@@ -38,7 +38,7 @@ const sets = [
     slug: "omega",
     name: "Омега сет",
     tag: "Универсальное сочетание",
-    status: "rented",
+    status: "available",
     statusUntil: "2.12",
     price: "4 000 ₽",
     duration: "6 дней",
@@ -219,7 +219,7 @@ const sets = [
   {
     slug: "doppler4",
     name: "Волнистое облако",
-    status: "tradeban",
+    status: "available",
     statusUntil: "2.12",
     tag: "Идеальное сочетание",
     price: "5 200 ₽",
