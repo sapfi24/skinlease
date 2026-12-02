@@ -1,18 +1,55 @@
+
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
+
+const STORAGE_KEY = "skinlease-winter-snow";
 
 export default function Header() {
   const [open, setOpen] = useState(false);
+  const [snowEnabled, setSnowEnabled] = useState(true);
+
+  useEffect(() => {
+    try {
+      setSnowEnabled(
+        localStorage.getItem(STORAGE_KEY) !== "off"
+      );
+    } catch {
+      setSnowEnabled(true);
+    }
+  }, []);
+
+  function toggleSnow() {
+    const next = !snowEnabled;
+
+    setSnowEnabled(next);
+
+    try {
+      localStorage.setItem(
+        STORAGE_KEY,
+        next ? "on" : "off"
+      );
+    } catch {}
+
+    window.dispatchEvent(
+      new CustomEvent("skinlease:snow-toggle", {
+        detail: { enabled: next },
+      })
+    );
+  }
 
   return (
     <header className="header">
+
+      {/* ОСНОВНАЯ ШАПКА */}
       <div className="header-inner">
+
+        {/* ЛОГОТИП */}
         <a href="/" className="logo">
           <img src="/logo.png" alt="SkinLease" />
         </a>
 
-        {/* ПК */}
+        {/* НАВИГАЦИЯ ПК */}
         <nav className="nav desktop-nav">
           <a href="/sets" className="nav-link">
             Сеты
@@ -39,7 +76,7 @@ export default function Header() {
           </a>
         </nav>
 
-        {/* Мобильная кнопка */}
+        {/* МОБИЛЬНАЯ КНОПКА */}
         <button
           type="button"
           className="mobile-menu-button"
@@ -49,9 +86,40 @@ export default function Header() {
         >
           {open ? "✕" : "☰"}
         </button>
+
       </div>
 
-      {/* Мобильное меню */}
+      {/* ПЕРЕКЛЮЧАТЕЛЬ СНЕГА — СПРАВА ОТ ШАПКИ */}
+      <button
+        type="button"
+        className="winter-snow-toggle winter-snow-toggle-outside"
+        onClick={toggleSnow}
+        aria-label={
+          snowEnabled ? "Выключить снег" : "Включить снег"
+        }
+        aria-pressed={snowEnabled}
+        title={
+          snowEnabled ? "Выключить снег" : "Включить снег"
+        }
+      >
+        <span
+          className="winter-snow-toggle-icon"
+          aria-hidden="true"
+        >
+          ❄
+        </span>
+
+        <span className="winter-snow-toggle-label">
+          Снег
+        </span>
+
+        <span
+          className="winter-snow-switch"
+          aria-hidden="true"
+        />
+      </button>
+
+      {/* МОБИЛЬНОЕ МЕНЮ */}
       {open && (
         <div className="mobile-menu">
           <a href="/sets" onClick={() => setOpen(false)}>
@@ -82,6 +150,7 @@ export default function Header() {
           </a>
         </div>
       )}
+
     </header>
   );
 }

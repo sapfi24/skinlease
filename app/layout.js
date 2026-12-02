@@ -1,13 +1,17 @@
 import "./globals.css";
+import "./winter.css";
+
 import Header from "../components/Header";
 import Footer from "../components/Footer";
 import CursorGlow from "../components/CursorGlow";
+import WinterSnow from "../components/WinterSnow";
 
 export const metadata = {
   metadataBase: new URL("https://www.skin-lease.ru"),
+
   icons: {
-  icon: "/favicon.ico",
-},
+    icon: "/favicon.ico",
+  },
 
   title: "SkinLease — аренда скинов CS2",
 
@@ -21,8 +25,10 @@ export const metadata = {
 
   openGraph: {
     title: "SkinLease — аренда скинов CS2",
+
     description:
       "Аренда скинов и готовых сетов CS2 по выгодным ценам. Без залога.",
+
     url: "https://www.skin-lease.ru/",
     siteName: "SkinLease",
     locale: "ru_RU",
@@ -38,6 +44,7 @@ export default function RootLayout({ children }) {
         <Header />
         {children}
         <Footer />
+        <WinterSnow />
       </body>
     </html>
   );

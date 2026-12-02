@@ -53,7 +53,6 @@ function formatStatusUntil(value) {
 
   const trimmedValue = value.trim();
 
-  // Формат даты: 27.10, 01.11, 5.09 и т.д.
   const dateMatch = trimmedValue.match(
     /^(\d{1,2})\.(\d{1,2})$/
   );
@@ -87,6 +86,11 @@ export default function SetCard({ set, index }) {
   const hasStatusTooltip =
     set.status !== "available" && Boolean(statusTooltip);
 
+  // Проверка новогодней скидки.
+  const hasDiscount =
+    set.discount === "yes" &&
+    Boolean(set.pastPrice);
+
   // На телефоне отслеживаем положение карточки
   // относительно центра экрана.
   useEffect(() => {
@@ -119,7 +123,6 @@ export default function SetCard({ set, index }) {
         const cardCenter = rect.top + rect.height / 2;
         const screenCenter = window.innerHeight / 2;
 
-        // Зона активации вокруг центра экрана.
         const tolerance = Math.max(
           45,
           Math.min(90, window.innerHeight * 0.1)
@@ -258,15 +261,29 @@ export default function SetCard({ set, index }) {
         </div>
       </div>
 
-      {/* ОТДЕЛЬНАЯ НИЖНЯЯ ПОЛОСА */}
+      {/* НИЖНЯЯ ПОЛОСА */}
       <div className="hud-footer">
-        <div className="hud-footer-item">
-          <span>АРЕНДА</span>
-          <strong>{set.price}</strong>
-        </div>
+
+        {/* АРЕНДА */}
+        <div className="hud-footer-item hud-footer-rent">
+  <span>АРЕНДА</span>
+
+  <div className="hud-footer-price">
+    <strong className="hud-footer-price-current">
+      {set.price}
+    </strong>
+
+    {hasDiscount && (
+      <s className="hud-footer-price-old">
+        {set.pastPrice}
+      </s>
+    )}
+  </div>
+</div>
 
         <div className="hud-footer-divider" />
 
+        {/* СРОК */}
         <div className="hud-footer-item">
           <span>СРОК</span>
           <strong>{set.duration}</strong>
@@ -274,10 +291,12 @@ export default function SetCard({ set, index }) {
 
         <div className="hud-footer-divider" />
 
+        {/* МАНИБЭК */}
         <div className="hud-footer-item">
           <span>МАНИБЭК</span>
           <strong>{moneyback}</strong>
         </div>
+
       </div>
     </a>
   );
