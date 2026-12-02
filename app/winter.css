@@ -378,3 +378,36 @@
     display: none;
   }
 }
+
+/* Мобильная версия: выравнивание цен в карточках */
+@media (max-width: 600px) {
+  .hud-footer-rent .hud-footer-price {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hud-footer-rent .hud-footer-price-current {
+    display: block;
+    text-align: center;
+  }
+
+  .hud-footer-rent .hud-footer-price-old {
+    position: absolute;
+    left: 0;
+    bottom: 100%;
+    margin-bottom: 1px;
+    font-size: 10px !important;
+    white-space: nowrap;
+  }
+}
+
+/* Мобильная версия: плашка новогодних скидок */
+@media (max-width: 600px) {
+  .hero::after {
+    left: 20px !important;
+    right: auto !important;
+    max-width: calc(100% - 110px);
+  }
+}
