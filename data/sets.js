@@ -4,7 +4,7 @@ const sets = [
     slug: "pink",
     name: "Неоново-розовый сет",
     tag: "Идеально для снайпера",
-    status: "rented",
+    status: "available",
     statusUntil: "4.12",
     discount: "yes",
     pastPrice: "4 750 ₽",
