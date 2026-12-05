@@ -233,7 +233,7 @@ const sets = [
     statusUntil: "5.12",
     discount: "yes",
     pastPrice: "6 500 ₽",
-    price: "5 000 ₽",
+    price: "5 250 ₽",
     duration: "6 дней",
     moneyback: "2 000 ₽",
     description:
