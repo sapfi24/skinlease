@@ -202,8 +202,8 @@ const sets = [
   {
     slug: "doppler4",
     name: "Волнистое облако",
-    status: "available",
-    statusUntil: "2.12",
+    status: "rented",
+    statusUntil: "11.12",
     tag: "Идеальное сочетание",
     discount: "yes",
     pastPrice: "6 350 ₽",
