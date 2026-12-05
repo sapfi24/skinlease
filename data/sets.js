@@ -230,7 +230,7 @@ const sets = [
     name: "Мистический сет",
     tag: "С готовым инвентарём",
     status: "rented",
-    statusUntil: "6.12",
+    statusUntil: "12.12",
     discount: "yes",
     pastPrice: "6 500 ₽",
     price: "5 250 ₽",
