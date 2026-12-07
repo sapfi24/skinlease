@@ -57,7 +57,7 @@ const sets = [
     slug: "blue",
     name: "Синий сет",
     tag: "С готовым инвентарём",
-    status: "rented",
+    status: "available",
     statusUntil: "7.12",
     discount: "yes",
     pastPrice: "4 750 ₽",
