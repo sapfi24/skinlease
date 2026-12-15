@@ -31,7 +31,7 @@ const sets = [
     slug: "omega",
     name: "Омега сет",
     tag: "Универсальное сочетание",
-    status: "rented",
+    status: "available",
     statusUntil: "15.12",
     discount: "yes",
     pastPrice: "4 900 ₽",
