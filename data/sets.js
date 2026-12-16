@@ -316,7 +316,7 @@ const sets = [
     slug: "doppler3",
     name: "Кристаллический сет",
     tag: "Идеальное сочетание",
-    status: "tradeban",
+    status: "available",
     statusUntil: "16.12",
     discount: "yes",
     pastPrice: "5 250 ₽",
