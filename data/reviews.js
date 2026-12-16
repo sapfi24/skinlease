@@ -216,6 +216,90 @@ const reviews = [
     sourceLink: "https://funpay.com/users/3664170/"
   },
 
+   {
+    id: 25,
+    name: "heerOo",
+    date: "Ноябрь 2026",
+    text: "best seller <3",
+    source: "FunPay",
+    sourceLink: "https://funpay.com/users/3664170/"
+  },
+
+   {
+    id: 26,
+    name: "benzinho",
+    date: "Ноябрь 2026",
+    text: "+rep Очень быстро ответил и отправил скины :)",
+    source: "FunPay",
+    sourceLink: "https://funpay.com/users/3664170/"
+  },
+
+    {
+    id: 27,
+    name: "Faliedas",
+    date: "Ноябрь 2026",
+    text: "топ",
+    source: "FunPay",
+    sourceLink: "https://funpay.com/users/3664170/"
+  },
+
+    {
+    id: 28,
+    name: "realitysurf1",
+    date: "Ноябрь 2026",
+    text: "всё хорошо",
+    source: "FunPay",
+    sourceLink: "https://funpay.com/users/3664170/"
+  },
+
+   {
+    id: 29,
+    name: "EgirEfrimov",
+    date: "Ноябрь 2026",
+    text: "топ",
+    source: "FunPay",
+    sourceLink: "https://funpay.com/users/3664170/"
+  },
+
+   {
+    id: 30,
+    name: "Ka111ana",
+    date: "Ноябрь 2026",
+    text: "все топ, советую брать!!!",
+    source: "FunPay",
+    sourceLink: "https://funpay.com/users/3664170/"
+  },
+
+   {
+    id: 31,
+    name: "Павлуша Ключевской",
+    date: "Декабрь 2026",
+    text: "всё четко, уважает русскую живопись",
+    source: "Avito",
+    sourceLink: "https://www.avito.ru/brands/247c7058bc49b1408b1756cb7c189bfe/all?gdlkerfdnwq=101&page_from=from_item_card_icon&iid=8409621957&sellerId=2f180813839c82dd35cb70311f9444f2"
+  },
+
+    {
+    id: 32,
+    name: "barstime",
+    date: "Декабрь 2026",
+    text: "Все отлично ! Всегда за арендой только к нему !",
+    source: "FunPay",
+    sourceLink: "https://funpay.com/users/3664170/"
+  },
+   
+ {
+    id: 33,
+    name: "Артём",
+    date: "Декабрь 2026",
+    text: "Рекомендую, продавец вежливый , сказал сделал , еще обращусь ! Хороших сделок",
+    source: "Avito",
+    sourceLink: "https://www.avito.ru/brands/247c7058bc49b1408b1756cb7c189bfe/all?gdlkerfdnwq=101&page_from=from_item_card_icon&iid=8409621957&sellerId=2f180813839c82dd35cb70311f9444f2"
+  },
+   
+   
+   
+
 ];
 
 export default reviews;
