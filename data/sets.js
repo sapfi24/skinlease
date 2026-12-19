@@ -97,7 +97,7 @@ const sets = [
   {
     slug: "snow",
     name: "Снежный сет",
-    status: "rented",
+    status: "available",
     statusUntil: "18.12",
     tag: "Идеально чистый",
     discount: "yes",
