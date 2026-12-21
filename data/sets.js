@@ -125,7 +125,7 @@ const sets = [
     name: "Тёмно-синий сет",
     tag: "С дополнительными скинами",
     statusUntil: "20.12",
-    status: "tradeban",
+    status: "available",
     discount: "yes",
     pastPrice: "3 550 ₽",
     price: "2 700 ₽",
