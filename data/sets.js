@@ -58,7 +58,7 @@ const sets = [
     name: "Синий сет",
     tag: "С готовым инвентарём",
     status: "rented",
-    statusUntil: "28.12",
+    statusUntil: "29.12",
     discount: "yes",
     pastPrice: "4 750 ₽",
     price: "3 650 ₽",
